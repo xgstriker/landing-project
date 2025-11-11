@@ -1,0 +1,24 @@
+'use client';
+import {FC} from 'react';
+
+const Health: FC<{
+    className?: string,
+    width?: number,
+    height?: number
+}> = ({
+          className,
+          width = 24,
+          height = 19
+      }) => (
+    <svg width={width} height={height} viewBox="0 0 24 19" fill="none" xmlns="http://www.w3.org/2000/svg"
+         className={className}>
+        <path
+            d="M20.1233 10.6827C24.6553 2.83312 16.3213 -2.38334 11.7047 2.23332C7.08806 -2.38334 -1.24588 2.83312 3.2861 10.6827C5.37186 14.2954 9.57851 17.6075 11.7047 18.1772C13.8308 17.6075 18.0375 14.2954 20.1233 10.6827Z"
+            stroke="currentColor" strokeMiterlimit="22.926" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M22.9095 9.33826H15.2245L13.4646 13.4771L9.94479 5.19942L8.18494 9.33826H0.5" stroke="currentColor"
+              strokeMiterlimit="22.926" strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+
+);
+
+export default Health;
